@@ -399,3 +399,33 @@ footer p{margin-left:auto;margin-right:auto;}
 @media print{#mainNav,#hero,#projects,#recent,#gallery,.publication-tools,#publicationCount,#publicationEmpty,form,.contact-form,#toTop,.experience-toggle,.skip-link{display:none!important;}section{padding:1rem 0!important;}#fullExperience,.accordion-collapse{display:block!important;height:auto!important;}body{font-size:10pt;color:black;background:white;}.container{max-width:none!important;}a{color:inherit;text-decoration:none;}.article-card,.experience-card{box-shadow:none!important;break-inside:avoid;}footer{background:white;color:black;}}
 
 .recent-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.section-shortcuts{display:flex;gap:1rem;flex-wrap:wrap;margin:.3rem 0 1.7rem;}.section-shortcuts a{font-size:.82rem;color:var(--primary);text-underline-offset:4px;}@media(max-width:767px){.recent-grid{grid-template-columns:1fr;}}
+
+/* Project awards */
+#awards { scroll-margin-top: 5rem; }
+.award-feature, .award-ita { border-radius: 1rem; }
+.award-feature {
+  display: grid;
+  grid-template-columns: minmax(9rem, 14rem) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 4rem);
+  padding: clamp(1.4rem, 4vw, 3rem);
+  background: #102c40;
+  color: #fff;
+}
+.award-feature img { display: block; width: 100%; height: auto; }
+.award-feature h3 { color: #fff; font-size: clamp(1.8rem, 3.6vw, 3rem); margin: .25rem 0; }
+.award-feature .eyebrow, .award-feature a { color: #ffd2ae; }
+.award-feature .award-category { font-weight: 600; color: #e3edf1; }
+.award-feature p, .award-ita p { max-width: 76ch; }
+.award-links { display: flex; flex-wrap: wrap; gap: .6rem 1.5rem; }
+#awards a { text-underline-offset: .23em; }
+.award-feature a:focus-visible { outline: 2px solid white; outline-offset: 4px; }
+.award-ita { margin: 1rem 0; padding: clamp(1.2rem, 3vw, 2rem); background: #f4f7f8; border-left: .35rem solid #9b6344; }
+.award-ita h3 { font-size: 1.4rem; }
+.award-entry { margin-top: 1.2rem; }
+.award-entry summary { cursor: pointer; color: #174c61; font-weight: 600; }
+.award-entry p { margin: .8rem 0 .4rem; max-width: 80ch; }
+@media (max-width: 767px) {
+  .award-feature { grid-template-columns: 1fr; gap: 1rem; }
+  .award-feature img { width: 8.5rem; }
+}
